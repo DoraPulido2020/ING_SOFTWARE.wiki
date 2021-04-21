@@ -8,7 +8,7 @@
 |CU04|Crear usuarios|Alta|
 |CU05|Consultar usuarios|Alta|
 |CU06|Modificar atributos de  usuarios|Alta|
-|CU10|Crear proyectos|Crear un nuevo proyecto|Alta|
+|CU10|Crear proyectos|Alta|
 |CU11|Consultar proyectos|Alta|
 |CU12|Modificar proyectos|Alta|
 
