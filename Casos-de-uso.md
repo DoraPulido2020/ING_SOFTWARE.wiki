@@ -2,7 +2,7 @@
 ### Proyecto Planificador_Tareas
 |Còdigo|Nombre corto |Descripciòn|Prioridad|
 |--------------------|---------------------|--------------------|--------------------|
-|CU01|Crear tareas|Crear un nuevo proyecto, se abra una ventana emergente, en donde por medio de casillas de texto se pida y se persista los siguientes datos para tener como referente en posteriores funcionalidades: Nombre del proyecto, persona encargada del proyecto, fecha de inicio del proyecto, descripción general del proyecto.|Alta|
+|[CU01](Crear-Actividad)|Crear tareas|Crear un nuevo proyecto, se abra una ventana emergente, en donde por medio de casillas de texto se pida y se persista los siguientes datos para tener como referente en posteriores funcionalidades: Nombre del proyecto, persona encargada del proyecto, fecha de inicio del proyecto, descripción general del proyecto.|Alta|
 |CU02|Consultar información de  tareas|Crear un nuevo proyecto, se abra una ventana emergente, en donde por medio de casillas de texto se pida y se persista los siguientes datos para tener como referente en posteriores funcionalidades: Nombre del proyecto, persona encargada del proyecto, fecha de inicio del proyecto, descripción general del proyecto.|Alta|
 |CU03|Modificar atributos de tareas|En dicha ventana también deben de haber dos botones, uno para guardar la información digitada por el usuario y otro para salir de esta ventana en caso de que se haya elegido esta opción erróneamente. Cabe destacar que esta información será utilizada posteriormente para guardar el archivo que contiene el proyecto.|Alta|
 |CU04|Crear usuarios|Persona encargada del proyecto|Alta|
