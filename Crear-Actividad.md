@@ -1,7 +1,7 @@
 ### Crear tareas
 ##  Identificaciòn
 
-|Còdigo|CU01|
+|Campo|Informaciòn|
 |--------------------|---------------------|
 |Nombre|Crear tareas|
 |Descripciòn|Crear tareas|
