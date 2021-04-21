@@ -3,8 +3,14 @@
 |Còdigo|Descripciòn|Prioridad|
 |--------------------|---------------------|--------------------|
 |CU01|Crear tareas|Alta|
-|CU02|Consultar información de  tareas|
+|CU02|Consultar información de  tareas|Alta|
 |CU03|Modificar atributos de tareas|Alta|
 |CU04|Crear usuarios|Alta|
 |CU05|Consultar usuarios|Alta|
 |CU06|Modificar atributos de  usuarios|Alta|
+|CU10|Crear proyectos|Alta|
+|CU11|Consultar proyectos|Alta|
+|CU12|Modificar proyectos|Alta|
+
+
+
