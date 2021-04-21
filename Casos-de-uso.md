@@ -3,7 +3,7 @@
 |Còdigo|Nombre corto |Prioridad|
 |--------------------|---------------------|--------------------|
 |[CU01](Crear-Actividad)|Crear tareas|Alta|
-|CU02|Consultar información de  tareas|Alta|
+|[CU02](Consultar-informaciòn)|Consultar información de  tareas|Alta|
 |CU03|Modificar atributos de tareas|Alta|
 |CU04|Crear usuarios|Alta|
 |CU05|Consultar usuarios|Alta|
