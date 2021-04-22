@@ -9,6 +9,6 @@
 |Datos salida|Se visualiza un mensaje de éxito y la información que se almacena en la base de datos.|
 |Mockup|Crear tareas|
 |Actor|Usuario|
-|Requerimiento bases|RQ05, RQ06|
+|Requerimiento base|RQ05, RQ06|
 |Precondiciones|No aplica.|
 |Poscondiciones|El sistema guarda en la base de datos la información que se ingresó en el   formulario y muestra un mensaje de éxito. Luego se visualiza en la pantalla los datos que se  ingresaron.|
