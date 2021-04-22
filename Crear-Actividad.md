@@ -4,7 +4,7 @@
 |Campo|Informaciòn|
 |--------------------|---------------------|
 |Nombre|Crear tareas|
-|Descripciòn|Quiero que la aplicación “planeador de actividades”, cuando el usuario quiera crear un nuevo proyecto, se abra una ventana emergente, en donde por medio de casillas de texto se pida y se persista los siguientes datos para tener como referente en posteriores funcionalidades: Nombre del proyecto, persona encargada del proyecto, fecha de inicio del proyecto, descripción general del proyecto. |
+|Descripciòn|El usuario ingresa la información de las entradas en los campos del formulario. Luego el usuario da clic en el botón “Crear”.|
 |Actor|Usuario|
 |Requerimiento bases|RQ02, RQ03|
 |Precondiciones|El usuario debe autenticarse con nombre de usuario y contraseña.|
