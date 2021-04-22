@@ -15,9 +15,9 @@
 |CU11|Consultar proyectos|Alta|
 |CU12|Modificar proyectos|Alta|
 |CU13|Generar reportes de  resultados|Alta|
-|CU14|Consultar información de  tareas|Alta|
-|CU15|Modificar estados de tareas|Alta|
-|CU16|Recibir notificaciones y alertas|Alta|
+|CU14|Consultar información de  tareas|Media|
+|CU15|Modificar estados de tareas|Media|
+|CU16|Recibir notificaciones y alertas|Media|
 
 
 
