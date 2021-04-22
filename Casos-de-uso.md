@@ -8,9 +8,17 @@
 |[CU04](Crear-usuarios)|Crear usuarios|Alta|
 |CU05|Consultar usuarios|Alta|
 |CU06|Modificar atributos de  usuarios|Alta|
+|CU07|Crear grupos de usuarios|Alta|
+|CU08|Consultar grupos de usuarios|Alta|
+|CU09|Modificar grupos de usuarios|Alta|
 |CU10|Crear proyectos|Alta|
 |CU11|Consultar proyectos|Alta|
 |CU12|Modificar proyectos|Alta|
+|CU13|Generar reportes de  resultados|Alta|
+|CU14|Consultar información de  tareas|Alta|
+|CU15|Modificar estados de tareas|Alta|
+|CU16|Recibir notificaciones y alertas|Alta|
+
 
 
 
