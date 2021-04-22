@@ -3,7 +3,7 @@
 
 |Campo|Informaciòn|
 |--------------------|---------------------|
-|Nombre|Crear tareas|
+|Nombre|Crear usuarios|
 |Descripciòn|El usuario ingresa la información de las entradas en los campos del formulario. Luego el usuario da clic en el botón “Crear”.|
 |Actor|Usuario|
 |Requerimiento bases|RQ05, RQ06|
