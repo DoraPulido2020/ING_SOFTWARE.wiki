@@ -7,7 +7,6 @@
 |Descripciòn|El usuario selecciona una tarea dentro de una lista generada.|
 |Datos entrada|Nivel de desagregación, Tarea a consultar|
 |Datos salida|Se visualiza nombre y descripción de la tarea, prioridad, fecha de entrega, estado, responsable y comentarios del responsable de una tarea|
-|Descripciòn|El usuario ingresa la información de las entradas en los campos del formulario. Luego el usuario da clic en el botón “Crear”.|
 |Mockup|Crear tareas|
 |Actor|Usuario|
 |Requerimiento base|RQ03|
