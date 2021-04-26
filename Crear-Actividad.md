@@ -16,7 +16,16 @@
 ##  Flujo de eventos
 |Paso|Autor|Acciòn|
 |--------------------|---------------------|---------------------|
-
+|1|Administrador|Hace clic en la pestaña tareas|
+|2|Sistema|Muestra en pantalla las opciones que se pueden elegir|
+|3|Administrador|Hace clic en el botòn crear tareas|
+|4|Sistema|El sistema muestra en pantalla los siguientes campos para ser diligenciados: 
+1. Nombre de tarea 
+2. Descripción de la tarea 
+3. Fecha de entrega 
+4. Nivel de prioridad. 
+5. Usuario asignado. 
+6. Proyecto asociado|
 ##  Excepciones
 |Paso|Soluciòn|
 |--------------------|---------------------|
