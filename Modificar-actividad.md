@@ -15,7 +15,7 @@
 ##  Flujo de eventos
 |Paso|Autor|Acciòn|
 |--------------------|---------------------|---------------------|
-|1|Administrador|Consulta un tarea de acuerdo al flujo de eventos del caso de uso CU03 (Consultar tarea)|
+|1|Administrador|Consulta un tarea de acuerdo al flujo de eventos del caso de uso CU02 (Consultar tarea)|
 |2|Sistema|Edita el información de la tarea que el sistema muestra en los campos que se mencionan en el caso de uso CU01 (Crear tarea)|
 |3|Administrador|Hace clic en el botón "Modificar"|
 |4|Sistema|El sistema modifica la información en la base de datos y arroja un mensaje de éxito.|
