@@ -20,12 +20,12 @@
 |2|Sistema|Muestra en pantalla las opciones que se pueden elegir en esta sección (Observar Mockups)|
 |3|Administrador|Hace clic en el botón "crear usuario"|
 |4|Sistema|El sistema muestra en pantalla los siguientes campos para ser diligenciados: 
-1. Nombre 
-2. Nickname 
-3. Grupo de usuarios asociado 
-4. Correo electrónico 
-5. Contraseña 
-6. Confirmación de contraseña|
+Nombre 
+Nickname 
+Grupo de usuarios asociado 
+Correo electrónico 
+Contraseña 
+Confirmación de contraseña|
 |5|Administrador|Digita información en los campos solicitados|
 |6|Administrador|Hace clic en el botón "Aceptar"|
 |7|Sistema|Guarda la información en la base de datos|
