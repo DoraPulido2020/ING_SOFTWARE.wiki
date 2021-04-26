@@ -13,3 +13,10 @@
 |Precondiciones|El usuario debe autenticarse con nombre de usuario y contraseña.|
 |Poscondiciones|El sistema guarda en la base de datos la información que se ingresó en el formulario y muestra un mensaje de éxito. Luego se visualiza en la pantalla los datos que se ingresaron.|
 
+##  Flujo de eventos
+|Paso|Autor|Acciòn|
+|--------------------|---------------------|---------------------|
+
+##  Excepciones
+|Paso|Soluciòn|
+|--------------------|---------------------|
