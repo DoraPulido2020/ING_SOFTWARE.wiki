@@ -15,14 +15,14 @@
 ##  Flujo de eventos
 |Paso|Autor|Acciòn|
 |--------------------|---------------------|---------------------|
-|1|Administrador|Hacer clic en la pestaña tareas|
-|2|Sistema|Consulta un tarea de acuerdo al flujo de eventos del caso de uso CU 03 (Consultar tarea)|
-|3|Administrador|Edita el información de la tarea que el sistema muestra en los campos que se mencionan en el caso de uso UC-01 (Crear tarea)|
-|4|Sistema|El sistema muestra en pantalla un campo para buscar tareas por coincidencias de texto y los siguientes filtros de búsqueda: Por usuario, por grupo de usuarios, por proyecto, por rango de fechas de entrega o por prioridad|
+|1|Administrador|Consulta un tarea de acuerdo al flujo de eventos del caso de uso CU03 (Consultar tarea)|
+|2|Sistema|Edita el información de la tarea que el sistema muestra en los campos que se mencionan en el caso de uso CU01 (Crear tarea)|
+|3|Administrador|Hace clic en el botón "Modificar"|
+|4|Sistema|El sistema modifica la información en la base de datos y arroja un mensaje de éxito.|
 ##  Excepciones
 |Paso|Soluciòn|
 |--------------------|---------------------|
-|1|Si no existen tareas con las condiciones que solicita el usuario en la base de datos, al dar clic en el botón “Buscar” se mostrará una pantalla sin información y un mensaje que informe al respecto.|
-|2|Si existen tareas que cumplan con los filtros que el usuario indique, se deben listar única y exclusivamente las tareas que cumplan con estas condiciones.|
-|3|Si no se hace uso de ningún filtro y se da clic en el botón buscar, el sistema debe arrojar un mensaje de error.|
+|1|Si los cambios cumplen con las características de los atributos a cambiar, el sistema modifica exitosamente el registro en la base de datos y muestra un mensaje de éxito.|
+|2|Si no se hace ningún cambio, la actualización se ejecuta normalmente y el registro permanece idéntico en la base de datos.|
+|3|Si los cambios no cumplen con las características de los atributos a cambiar, el sistema no  realiza la actualización y muestra un mensaje de error.|
 
