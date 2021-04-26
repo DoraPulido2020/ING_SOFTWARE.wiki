@@ -6,7 +6,7 @@
 |[CU02](Consultar-informaciòn)|Consultar información de  tareas|Alta|
 |[CU03](Modificar-actividad)|Modificar atributos de tareas|Alta|
 |[CU04](Crear-usuarios)|Crear usuarios|Alta|
-|[CU05]|(Consultar-usuarios)|Consultar usuarios|Alta|
+|[CU05](Consultar-usuarios)|Consultar usuarios|Alta|
 |CU06|Modificar atributos de  usuarios|Alta|
 |CU07|Crear grupos de usuarios|Alta|
 |CU08|Consultar grupos de usuarios|Alta|
