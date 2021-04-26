@@ -7,7 +7,7 @@
 |Datos entrada|Nombre de tarea, Descripción de la tarea, Fecha de entrega, Nivel de prioridad, Usuario asignado, Proyecto asociado|
 |Datos salida|Se visualiza un mensaje de éxito y la información que se almacena en la base de datos.|
 |Descripciòn|El usuario ingresa la información de las entradas en los campos del formulario. Luego el usuario da clic en el botón “Crear”.|
-|Mockup|https://user-images.githubusercontent.com/69682620/116125538-3da7bc80-a68b-11eb-9cbf-07fe0383d786.png|
+|Mockup|![image](https://user-images.githubusercontent.com/69682620/116143230-7e5e0080-a6a0-11eb-8e7a-1f66b839ba01.png)|
 |Actor|Usuario|
 |Requerimiento base|RQ02, RQ03|
 |Precondiciones|El usuario debe autenticarse con nombre de usuario y contraseña.|
