@@ -29,3 +29,7 @@
 ##  Excepciones
 |Paso|Soluciòn|
 |--------------------|---------------------|
+|1|Si hay algún campo del formulario que es obligatorio y está sin diligenciar, al momento de intentar almacenar la información en la base de datos, se visualizará en pantalla un mensaje de error.|
+|2|Si se ingresa un dato en el formulario que es incompatible con el tipo de dato asignado al campo, se visualizará en pantalla un mensaje de error.|
+|3|Si se ingresa un dato en el formulario que excede la longitud establecida para el campo, se visualizará en pantalla un mensaje de error.|
+|4|Si todos los campos del formulario están debidamente diligenciados, al momento de guardar la información en la base de datos, se visualizará en pantalla un mensaje de éxito.|
