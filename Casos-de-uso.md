@@ -11,7 +11,7 @@
 |[CU07](Crear-grupos-de-usuarios)|Crear grupos de usuarios|Alta|
 |[CU08](Consultar-grupos-de-usuarios)|Consultar grupos de usuarios|Alta|
 |[CU09](Modificar-grupos-de-usuarios)|Modificar grupos de usuarios|Baja|
-|CU10|Crear proyectos|Alta|
+|[CU10](Crear-proyectos)|Crear proyectos|Media|
 |CU11|Consultar proyectos|Alta|
 |CU12|Modificar proyectos|Alta|
 |CU13|Generar reportes de  resultados|Alta|
