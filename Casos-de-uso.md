@@ -2,9 +2,9 @@
 ### Proyecto Planificador_Tareas
 |Còdigo|Nombre corto |Prioridad|
 |--------------------|---------------------|--------------------|
-|[CU01](Crear-Actividad)|Crear tareas|Alta|
-|[CU02](Consultar-informaciòn)|Consultar información de  tareas|Alta|
-|[CU03](Modificar-actividad)|Modificar atributos de tareas|Alta|
+|[CU01](Crear-tareas)|Crear tareas|Alta|
+|[CU02](Consultar-información-de--tareas)|Consultar información de  tareas|Alta|
+|[CU03](Modificar-atributos-de-tareas)|Modificar atributos de tareas|Alta|
 |[CU04](Crear-usuarios)|Crear usuarios|Alta|
 |[CU05](Consultar-usuarios)|Consultar usuarios|Alta|
 |[CU06](Modificar-atributos-de-usuarios)|Modificar atributos de  usuarios|Alta|
