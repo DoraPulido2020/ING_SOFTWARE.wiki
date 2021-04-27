@@ -18,7 +18,7 @@
 |1|Responsable|Toca la opción "ir a tablero de trabajo" en la pantalla principal.|
 |2|Sistema|Muestra en pantalla un listado las tareas asignadas al usuario y a su grupo de usuarios según el estado en que se encuentran.|
 |3|Responsable|Por medio de Drag & Drop, el usuario cambia de una manera visual el estado de la tarea.|
-|4|Sistema|Muestra un mensaje de éxito|
+|4|Sistema|Muestra un mensaje de éxito.|
 ##  Excepciones
 |Paso|Soluciòn|
 |--------------------|---------------------|
