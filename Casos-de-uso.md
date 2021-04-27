@@ -13,7 +13,7 @@
 |[CU09](Modificar-grupos-de-usuarios)|Modificar grupos de usuarios|Baja|
 |[CU10](Crear-proyectos)|Crear proyectos|Media|
 |[CU11](Consultar-proyectos)|Consultar proyectos|Baja|
-|CU12|Modificar atributos de proyectos|Baja|
+|[CU12](Modificar-atributos-de-proyectos)|Modificar atributos de proyectos|Baja|
 |CU13|Generar reportes de resultados|Alta|
 |CU14|Consultar información de tareas|Alta|
 |CU15|Modificar estados de tareas|Alta|
