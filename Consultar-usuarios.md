@@ -8,7 +8,7 @@
 |Datos entrada|Nivel de desagregación, Usuario a consultar|
 |Datos salida|Se visualiza la información asociada al usuario que se haya seleccionado en la lista.|
 |Mockup|crear|
-|Requerimiento base|RQ06|
+|Requerimiento base|CU06|
 |Precondiciones|El usuario selecciona un nivel de desagregación: Por grupo de usuarios o por coincidencias de búsqueda.|
 |Poscondiciones|El sistema muestra en pantalla el nombre, nickname, correo electrónico y dos campos para contraseña y confirmación de contraseña (Cambio).|
 
