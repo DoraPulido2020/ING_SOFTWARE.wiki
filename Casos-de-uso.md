@@ -8,7 +8,7 @@
 |[CU04](Crear-usuarios)|Crear usuarios|Alta|
 |[CU05](Consultar-usuarios)|Consultar usuarios|Alta|
 |[CU06](Modificar-atributos-de-usuarios)|Modificar atributos de  usuarios|Alta|
-|CU07|Crear grupos de usuarios|Alta|
+|[CU07](Crear-grupos-de-usuarios)|Crear grupos de usuarios|Alta|
 |CU08|Consultar grupos de usuarios|Alta|
 |CU09|Modificar grupos de usuarios|Alta|
 |CU10|Crear proyectos|Alta|
