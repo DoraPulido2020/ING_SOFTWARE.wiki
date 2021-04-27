@@ -6,7 +6,7 @@
 |Nombre|Generar reportes de resultados|
 |Descripciòn|El usuario da clic en el botón "Generar" y el reporte se visualiza en pantalla. |
 |Datos entrada|Usuario, proyecto o por grupo de usuarios|
-|Datos salida|Se visualiza una gráfica de líneas estadística en donde se compara las tareas realizadas Vrs Las tareas que se realizaron semanalmente, además de un cuadro de salida donde se muestra: Cantidad de tareas asignadas, Cantidad de tareas realizadas, Cantidad de tareas realizándose, Cantidad de tareas por realizar, Lista de tareas asignadas. Todo esto según el usuario, proyecto o grupo de usuarios seleccionado|
+|Datos salida|Se visualiza una gráfica de líneas estadística en donde se compara las tareas realizadas Vrs Las tareas que se realizaron semanalmente, además de un cuadro de salida donde se muestra: Cantidad de tareas asignadas, Cantidad de tareas realizadas, Cantidad de tareas realizándose, Cantidad de tareas por realizar, Lista de tareas asignadas. Todo esto según el usuario, proyecto o grupo de usuarios seleccionado.|
 |Mockup|crear|
 |Requerimiento base|CU07|
 |Precondiciones|El usuario debe seleccionar un usuario, proyecto o un grupo de usuarios.|
@@ -15,12 +15,12 @@
 ##  Flujo de eventos
 |Paso|Autor|Acciòn|
 |--------------------|---------------------|---------------------|
-|1|Administrador|Hace clic en la pestaña "Reportes"|
-|2|Sistema|Muestra en pantalla las opciones que se pueden elegir en esta sección: Reporte por usuarios, por grupo de usuarios o por proyecto|
+|1|Administrador|Hace clic en la pestaña "Reportes".|
+|2|Sistema|Muestra en pantalla las opciones que se pueden elegir en esta sección: Reporte por usuarios, por grupo de usuarios o por proyecto.|
 |3|Administrador|Hace clic en alguna de las tres opciones.|
-|4|Sistema|Muestra en pantalla una lista donde se permite escoger un usuario, o un grupo de usuario o un proyecto. Segun lo seleccionado|
-|5|Administrador|Selecciona una opción dentro de la lista y da clic en el botón "Generar reporte" |
-|6|Administrador|Hace clic en el botón "Aceptar"|
+|4|Sistema|Muestra en pantalla una lista donde se permite escoger un usuario, o un grupo de usuario o un proyecto. Segun lo seleccionado.|
+|5|Administrador|Selecciona una opción dentro de la lista y da clic en el botón "Generar reporte".|
+|6|Administrador|Hace clic en el botón "Aceptar".|
 |7|Sistema|Muestra en pantalla gráfica de lineas estadísticas y cuadros de salida.|
 
 
