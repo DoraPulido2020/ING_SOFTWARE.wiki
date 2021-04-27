@@ -8,7 +8,7 @@
 |Datos entrada|Información de campos a modificar|
 |Datos salida|Se actualiza la información en la base de datos y se visualiza en pantalla la información actualizada y un mensaje de éxito.|
 |Mockup|crear|
-|Requerimiento base|RQ06|
+|Requerimiento base|CU06|
 |Precondiciones|El usuario debe realizar una consulta y seleccionar un usuario.|
 |Poscondiciones|El sistema guarda los cambios en la base de datos y muestra un mensaje de éxito.|
 
