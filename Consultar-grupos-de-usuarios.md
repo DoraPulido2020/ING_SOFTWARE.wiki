@@ -8,7 +8,7 @@
 |Datos entrada|Texto para coincidencias de búsqueda|
 |Datos salida|El sistema muestra en pantalla la información del grupo seleccionado, así como un listado de todos los usuarios asociados a el.|
 |Mockup|crear|
-|Requerimiento base|RQ07|
+|Requerimiento base|CU07|
 |Precondiciones|El usuario digita en un campo de texto para encontrar coincidencias en la base    de datos según lo ingresado.|
 |Poscondiciones|El sistema muestra en pantalla la información del grupo seleccionado, así como un listado de todos los usuarios asociados a el.|
 
