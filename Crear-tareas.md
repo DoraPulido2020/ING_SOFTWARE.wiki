@@ -9,7 +9,7 @@
 |Descripciòn|El usuario ingresa la información de las entradas en los campos del formulario. Luego el usuario da clic en el botón “Crear”.|
 |Mockup|![image](https://user-images.githubusercontent.com/69682620/116143230-7e5e0080-a6a0-11eb-8e7a-1f66b839ba01.png)|
 |Actor|Usuario|
-|Requerimiento base|RQ02, RQ03|
+|Requerimiento base|CU02, CU03|
 |Precondiciones|El usuario debe autenticarse con nombre de usuario y contraseña.|
 |Poscondiciones|El sistema guarda en la base de datos la información que se ingresó en el formulario y muestra un mensaje de éxito. Luego se visualiza en la pantalla los datos que se ingresaron.|
 
