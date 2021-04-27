@@ -16,7 +16,7 @@
 |[CU12](Modificar-atributos-de-proyectos)|Modificar atributos de proyectos|Baja|
 |[CU13](Generar-reportes-de-resultados)|Generar reportes de resultados|Alta|
 |[CU14](Consultar-tareas-asignadas)|Consultar tareas asignadas|Alta|
-|CU15|Modificar estados de tareas|Alta|
+|[CU15](Modificar-estados-de-tareas)|Modificar estados de tareas|Alta|
 |CU16|Recibir notificaciones y alertas|Media|
 
 
