@@ -9,7 +9,7 @@
 |Datos salida|Se visualiza nombre y descripción de la tarea, prioridad, fecha de entrega, estado, responsable y comentarios del responsable de una tarea|
 |Mockup|![image](https://user-images.githubusercontent.com/69682620/116143674-0ba15500-a6a1-11eb-884a-96601efc9027.png)|
 |Actor|Usuario|
-|Requerimiento base|RQ03|
+|Requerimiento base|CU03|
 |Precondiciones|El usuario selecciona un nivel de desagregación: Por usuario, por grupo de usuarios, por proyecto, por rango de fechas de entrega o por prioridad.|
 |Poscondiciones|El sistema muestra en pantalla nombre y descripción, prioridad, fecha de entrega, estado, responsable y comentarios del responsable de la tarea seleccionada.|
 
