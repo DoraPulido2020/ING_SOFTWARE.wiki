@@ -17,13 +17,12 @@
 |--------------------|---------------------|---------------------|
 |1|Administrador|Hace clic en la pestaña "Grupos de usuarios"|
 |2|Sistema|Muestra en pantalla las opciones que se pueden elegir en esta sección (Observar Mockups)|
-|3|Administrador|Hace clic en el botón "consultar grupos de usuarios"|
-|4|Sistema|El sistema muestra en pantalla un campo para buscar grupos de usuarios por coincidencias de texto|
-|5|Administrador|Digita información en el campo de texto|
-|6|Administrador|Hace clic en el botón "Buscar"|
-|7|Sistema|Muestra en pantalla un listado con los grupos de usuarios que coinciden con la búsqueda.|
-|8|Administrador|Da clic en un grupo de usuarios que desee consultar y que esté dentro del listado |
-|9|Sistema|Muestra en pantalla la información del grupo de usuarios|
+|3|Administrador|Hace clic en el botón "crear grupos de usuarios"|
+|4|Sistema|El sistema muestra en pantalla los siguientes campos para ser diligenciados: Nombre del grupo, Descripción y la opción de seleccionar los usuarios asociados.|
+|5|Administrador|Ingresa información en los campos solicitados|
+|6|Administrador|Hace clic en el botón "Aceptar"|
+|7|Sistema|Guarda la información en la base de datos.|
+
 
 ##  Excepciones
 |Paso|Soluciòn|
