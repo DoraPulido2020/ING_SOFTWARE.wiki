@@ -1,9 +1,9 @@
-### Consultar tareas
+### Consultar tareas asignadas
 ##  Identificaciòn
 
 |Campo|Informaciòn|
 |--------------------|---------------------|
-|Nombre|Consultar información de  tareas|
+|Nombre|Consultar tareas asignadas|
 |Descripciòn|El usuario selecciona una tarea de las que se muestren en pantalla para ver la información asociada.|
 |Datos entrada|Tarea a consultar|
 |Datos salida|Según la tarea que se seleccione, se observará el nombre de la tarea, la descripción, fecha de entrega, estado y prioridad.|
