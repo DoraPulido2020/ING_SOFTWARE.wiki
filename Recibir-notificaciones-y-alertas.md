@@ -8,6 +8,7 @@
 |Datos entrada|No aplica|
 |Datos salida|En la pantalla principal de la aplicación, se informará al usuario sobre: Cambios de estado realizados por todo aquel que pertenezca al usuario y a su grupo de usuarios. Tareas nuevas asignadas o reasignadas al usuario o a grupos de usuarios por el administrador.Tareas que tengan fecha de entrega próxima y no se hayan realizado aún.|
 |Mockup|Crear|
+|Diagrama caso de uso recibir notificaciones y alertas|![image](https://user-images.githubusercontent.com/69682620/118892399-77ed2e00-b8c6-11eb-92af-3e7654f27ceb.png)|
 |Actor|Usuario|
 |Requerimiento bases||
 |Precondiciones|El usuario o el administrador deber hacer modificaciones sobre las tareas que pertenezcan al grupo de trabajo o el administrador debe crear o modificar usuarios o grupos de usuarios.|
