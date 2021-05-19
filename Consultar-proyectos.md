@@ -8,6 +8,7 @@
 |Datos entrada|Texto para coincidencias de búsqueda|
 |Datos salida|El sistema muestra en pantalla la información del proyecto seleccionado.|
 |Mockup|crear|
+|Diagrama caso de uso consultar proyectos|![image](https://user-images.githubusercontent.com/69682620/118890441-46736300-b8c4-11eb-9f55-8230bfff21a5.png)|
 |Requerimiento base|CU12|
 |Precondiciones|El usuario digita en un campo de texto para encontrar coincidencias en la base de datos según lo ingresado.|
 |Poscondiciones|El sistema muestra en pantalla la información del proyecto seleccionado.|
