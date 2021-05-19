@@ -8,6 +8,7 @@
 |Datos entrada|Nombre, Nickname, Grupo de usuarios asociado, Correo electrónico, Contraseña, Confirmación de contraseña|
 |Datos salida|Se visualiza un mensaje de éxito y la información que se almacena en la base de datos.|
 |Mockup|![image](https://user-images.githubusercontent.com/69682620/116145886-7a7fad80-a6a3-11eb-99bc-586d7c88a5cf.png)|
+|Diagrama caso de uso crear usuarios|![image](https://user-images.githubusercontent.com/69682620/118887753-66a12300-b8c0-11eb-97be-925a2567d315.png)|
 |Actor|Usuario|
 |Requerimiento base|CU05, CU06|
 |Precondiciones|No aplica.|
