@@ -8,7 +8,7 @@
 |Datos salida|Se visualiza un mensaje de éxito y la información que se almacena en la base de datos.|
 |Descripciòn|El usuario ingresa la información de las entradas en los campos del formulario. Luego el usuario da clic en el botón “Crear”.|
 |Mockup|![image](https://user-images.githubusercontent.com/69682620/116143230-7e5e0080-a6a0-11eb-8e7a-1f66b839ba01.png)|
-|Diagrma caso de uso|![image](https://user-images.githubusercontent.com/69682620/118886553-b848ae00-b8be-11eb-9298-71675250fce1.png)|
+|Diagrama caso de uso crear tareas|![image](https://user-images.githubusercontent.com/69682620/118886553-b848ae00-b8be-11eb-9298-71675250fce1.png)|
 |Actor|Usuario|
 |Requerimiento base|CU02, CU03|
 |Precondiciones|El usuario debe autenticarse con nombre de usuario y contraseña.|
