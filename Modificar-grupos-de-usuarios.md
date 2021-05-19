@@ -8,7 +8,7 @@
 |Datos entrada|Información de campos a modificar|
 |Datos salida|Se actualiza la información en la base de datos y se visualiza en pantalla la información actualizada y un mensaje de éxito.|
 |Mockup|crear|
-|Diagrama de caso de uso modificar grupos de usuarios|![image](https://user-images.githubusercontent.com/69682620/118889118-45413680-b8c2-11eb-8d41-577ca007eb21.png)|
+|Diagrama de caso de uso modificar grupos de usuarios|![image](https://user-images.githubusercontent.com/69682620/118889247-7588d500-b8c2-11eb-9d62-3df26020c395.png)|
 |Requerimiento base||
 |Precondiciones|El usuario debe realizar una consulta y seleccionar un grupo de usuarios.|
 |Poscondiciones|El sistema guarda los cambios en la base de datos y muestra un mensaje de éxito.|
