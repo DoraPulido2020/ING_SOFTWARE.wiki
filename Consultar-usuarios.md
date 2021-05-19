@@ -8,6 +8,7 @@
 |Datos entrada|Nivel de desagregación, Usuario a consultar|
 |Datos salida|Se visualiza la información asociada al usuario que se haya seleccionado en la lista.|
 |Mockup|crear|
+|Diagrama caso de uso consultar usuarios|![image](https://user-images.githubusercontent.com/69682620/118888109-d44d4f00-b8c0-11eb-8071-811da2fc60c8.png)|
 |Requerimiento base|CU06|
 |Precondiciones|El usuario selecciona un nivel de desagregación: Por grupo de usuarios o por coincidencias de búsqueda.|
 |Poscondiciones|El sistema muestra en pantalla el nombre, nickname, correo electrónico y dos campos para contraseña y confirmación de contraseña (Cambio).|
