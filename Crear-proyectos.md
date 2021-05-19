@@ -8,6 +8,7 @@
 |Datos entrada|Nombre del proyecto, Descripción, Fecha de inicio y Fecha de fin|
 |Datos salida|Se visualiza un mensaje de éxito y la información que se almacena en la base de datos.|
 |Mockup|crear|
+|Diagrama caso de uso crear proyectos|![image](https://user-images.githubusercontent.com/69682620/118890259-fdbbaa00-b8c3-11eb-8f17-395bdef33050.png)|
 |Requerimiento base||
 |Precondiciones|No aplica|
 |Poscondiciones|El sistema guarda en la base de datos la información que se ingresó en el formulario y muestra un mensaje de éxito. Luego se visualiza en la pantalla los datos que se ingresaron.|
