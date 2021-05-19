@@ -8,6 +8,7 @@
 |Datos entrada|Tarea a modificar|
 |Datos salida|Según la tarea que se elija, el estado de la tarea a cambia (Posibles estados: Lista, por hacer, realizándose, interrumpida).|
 |Mockup|Crear|
+|Diagrama caso de uso modificar estados de tareas|![image](https://user-images.githubusercontent.com/69682620/118892241-365c8300-b8c6-11eb-8a4c-5b6048dc542c.png)|
 |Actor|Usuario|
 |Requerimiento bases||
 |Precondiciones|El administrador debe crear y asignar una tarea a los usuarios de un grupo de trabajo.|
