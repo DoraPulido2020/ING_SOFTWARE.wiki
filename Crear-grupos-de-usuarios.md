@@ -8,6 +8,7 @@
 |Datos entrada|Nombre del grupo, Descripción, Usuarios asociados (Opcional)|
 |Datos salida|Se visualiza un mensaje de éxito y la información que se almacena en la base de datos.|
 |Mockup|crear|
+|Diagrama caso de uso crear grupos de usuarios|![image](https://user-images.githubusercontent.com/69682620/118888701-9b61aa00-b8c1-11eb-8741-a68930168fac.png)|
 |Requerimiento base||
 |Precondiciones|No aplica|
 |Poscondiciones|El sistema guarda en la base de datos la información que se ingresó en el formulario y muestra un mensaje de éxito. Luego se visualiza en la pantalla los datos que se ingresaron.|
