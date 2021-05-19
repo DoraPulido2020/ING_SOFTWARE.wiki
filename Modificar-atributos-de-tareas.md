@@ -8,6 +8,7 @@
 |Datos entrada|Nuevos valores de los atributos a cambiar|
 |Datos salida|Se actualiza la información en la base de datos y se visualiza en pantalla la información actualizada y un mensaje de éxito.|
 |Mockup|![image](https://user-images.githubusercontent.com/69682620/116142876-098ac680-a6a0-11eb-92be-ec2fdd2cfdf5.png)|
+|Diagrama caso de uso modificar atributos de tareas |![image](https://user-images.githubusercontent.com/69682620/118887363-dfec4600-b8bf-11eb-91c7-5f2d640caa62.png)|
 |Actor|Usuario|
 |Requerimiento bases|CU01,CU02|
 |Precondiciones|El usuario debe realizar una consulta y seleccionar una tarea.|
