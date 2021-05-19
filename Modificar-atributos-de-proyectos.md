@@ -8,6 +8,7 @@
 |Datos entrada|Información de campos a modificar|
 |Datos salida|Se actualiza la información en la base de datos y se visualiza en pantalla la información actualizada y un mensaje de éxito.|
 |Mockup|crear|
+|Diagrama caso de uso modificar atributos de proyectos |![image](https://user-images.githubusercontent.com/69682620/118890856-082a7380-b8c5-11eb-84fb-7a845aeeb59f.png)|
 |Requerimiento base||
 |Precondiciones|El usuario debe realizar una consulta y seleccionar un grupo de usuarios.|
 |Poscondiciones|El sistema guarda los cambios en la base de datos y muestra un mensaje de éxito.|
