@@ -8,6 +8,7 @@
 |Datos entrada|Tarea a consultar|
 |Datos salida|Según la tarea que se seleccione, se observará el nombre de la tarea, la descripción, fecha de entrega, estado y prioridad.|
 |Mockup|Crear|
+|Diagrama de caso de uso consultar tareas asignadas|![image](https://user-images.githubusercontent.com/69682620/118892036-e41b6200-b8c5-11eb-803f-428bd08b16dc.png)|
 |Requerimiento base|CU15|
 |Precondiciones|El administrador debe crear y asignar una tarea a los usuarios de un grupo de trabajo.|
 |Poscondiciones|El usuario observa en pantalla el nombre, la descripción, fecha de entrega, estado y prioridad de la tarea que se haya seleccionado.|
