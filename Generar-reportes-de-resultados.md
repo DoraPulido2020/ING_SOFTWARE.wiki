@@ -8,6 +8,7 @@
 |Datos entrada|Usuario, proyecto o por grupo de usuarios|
 |Datos salida|Se visualiza una gráfica de líneas estadística en donde se compara las tareas realizadas Vrs Las tareas que se realizaron semanalmente, además de un cuadro de salida donde se muestra: Cantidad de tareas asignadas, Cantidad de tareas realizadas, Cantidad de tareas realizándose, Cantidad de tareas por realizar, Lista de tareas asignadas. Todo esto según el usuario, proyecto o grupo de usuarios seleccionado.|
 |Mockup|crear|
+|Diagrama caso de uso generar reportes de resultados|![image](https://user-images.githubusercontent.com/69682620/118891832-930b6e00-b8c5-11eb-9c94-e54a2779212f.png)|
 |Requerimiento base|CU07|
 |Precondiciones|El usuario debe seleccionar un usuario, proyecto o un grupo de usuarios.|
 |Poscondiciones|Se visualiza gráfica de líneas estadísticas y el cuadro de salida.|
