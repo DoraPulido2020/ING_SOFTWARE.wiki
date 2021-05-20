@@ -1,4 +1,4 @@
 ### Proyecto Planificador_Tareas
 |Diagrama entidad relaciòn|
 |--------------------|
-|![image](https://user-images.githubusercontent.com/69682620/118894240-78d38f00-b8c9-11eb-846b-1ae9f30babf2.png)|
+|![image](https://user-images.githubusercontent.com/69682620/119029567-62334380-b96e-11eb-8587-c94be8951129.png)|
